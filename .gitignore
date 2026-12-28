@@ -1,5 +1,31 @@
+# Build outputs
+build/
 .gradle/
+.kotlin/
+.cxx/
+captures/
+core/target/
+
+# Local configuration and signing material (never commit these)
 local.properties
-**/build/
-*.iml
+keystore.properties
+*.jks
+*.keystore
+
+# Your own device addresses for tools/dev/ (see devices.env.example)
+tools/dev/devices.env
+
+# Raw latency runs (logs per run); summaries are committed under docs/latency/
+tools/latency/out/
+
+# IDEs and OS files
 .idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Embedded-tailnet test: built library, local Go tools, Headscale data (keys, database)
+app/libs/tailnet.aar
+app/libs/tailnet-sources.jar
+tools/tailnet/.bin/
+tools/tailnet/data/

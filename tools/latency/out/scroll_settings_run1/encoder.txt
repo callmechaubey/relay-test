@@ -1,0 +1,9 @@
+--------- beginning of main
+10-10 23:33:27.859 I/teleset-screen-encoder(31150): encoder 59.0 fps, 6.3 KB/frame, 14 keyframes (12 KB each), capture-to-output 51.4 ms avg 87.9 ms max
+10-10 23:33:29.863 I/teleset-screen-encoder(31150): encoder 59.9 fps, 5.5 KB/frame, 12 keyframes (12 KB each), capture-to-output 59.9 ms avg 121.9 ms max
+10-10 23:33:31.877 I/teleset-screen-encoder(31150): encoder 60.6 fps, 6.0 KB/frame, 10 keyframes (12 KB each), capture-to-output 47.9 ms avg 77.4 ms max
+10-10 23:33:33.891 I/teleset-screen-encoder(31150): encoder 59.1 fps, 6.2 KB/frame, 11 keyframes (12 KB each), capture-to-output 46.7 ms avg 83.5 ms max
+10-10 23:33:35.898 I/teleset-screen-encoder(31150): encoder 58.3 fps, 5.2 KB/frame, 9 keyframes (12 KB each), capture-to-output 45.2 ms avg 64.6 ms max
+10-10 23:33:37.905 I/teleset-screen-encoder(31150): encoder 57.8 fps, 5.3 KB/frame, 9 keyframes (12 KB each), capture-to-output 46.4 ms avg 91.1 ms max
+10-10 23:33:39.911 I/teleset-screen-encoder(31150): encoder 51.4 fps, 6.1 KB/frame, 11 keyframes (12 KB each), capture-to-output 43.7 ms avg 60.1 ms max
+10-10 23:33:42.063 I/teleset-screen-encoder(31150): encoder 37.6 fps, 4.5 KB/frame, 7 keyframes (12 KB each), capture-to-output 47.4 ms avg 86.0 ms max

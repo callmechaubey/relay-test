@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: 2026 The Teleset authors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Release build, started by hand. It builds release APKs for each ABI and the checksums.
+# Signing uses a keystore the maintainer holds: the keystore is never stored in the
+# repository. Without the signing secrets the APKs stay unsigned, and the checksums are
+# still produced so they can be signed offline (see docs/releasing.md).
+
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to build, e.g. 0.1.0"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Release APKs
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+      - uses: android-actions/setup-android@v3
+      - name: Install SDK and NDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null
+          sdkmanager "platforms;android-37.2" "build-tools;36.0.0" "ndk;30.0.16248370"
+      - name: Install the Rust toolchain and cargo-ndk
+        run: |
+          rustup show
+          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+          cargo install cargo-ndk --locked
+      - name: Build release APKs
+        run: ./gradlew --no-daemon :app:assembleRelease
+      - name: Checksums
+        run: |
+          cd app/build/outputs/apk/release
+          sha256sum *.apk > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: teleset-${{ inputs.version }}-apks
+          path: app/build/outputs/apk/release/

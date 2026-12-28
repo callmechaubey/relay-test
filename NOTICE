@@ -1,0 +1,38 @@
+Teleset
+Copyright 2026 The Teleset authors
+
+This product is licensed under the Apache License, Version 2.0. The full text is in
+LICENSE and LICENSES/Apache-2.0.txt.
+
+This product includes software developed by third parties. Each component keeps its own
+licence. Full texts are in LICENSES/ or in the file named for that component.
+
+--------------------------------------------------------------------------------
+scrcpy: Apache License 2.0
+  Copyright (C) 2018 Genymobile
+  Copyright (C) 2018-2026 Romain Vimont
+  https://github.com/Genymobile/scrcpy
+  Adapted files, modified by The Teleset authors:
+    helper/src/main/kotlin/org/teleset/helper/system/Workarounds.kt
+    helper/src/main/kotlin/org/teleset/helper/system/FakeContext.kt
+
+--------------------------------------------------------------------------------
+AndroidX, Jetpack Compose, Kotlin, kotlinx.coroutines: Apache License 2.0
+  Copyright their respective authors. Exact versions are pinned in gradle/libs.versions.toml.
+
+--------------------------------------------------------------------------------
+Special Elite font: Apache License 2.0
+  Copyright (c) 2010 Brian J. Bonislawsky (Astigmatic)
+  third_party/fonts/SpecialElite-LICENSE.txt
+
+--------------------------------------------------------------------------------
+Courier Prime font: SIL Open Font License 1.1
+  Copyright 2015 The Courier Prime Project Authors
+  third_party/fonts/CourierPrime-OFL.txt
+
+--------------------------------------------------------------------------------
+Rust crates in core/: MIT, Apache-2.0, BSD-3-Clause, ISC, Unicode-3.0 and Unlicense
+  Each crate's own licence applies. Versions are pinned in core/Cargo.lock and the
+  licence policy is enforced by cargo-deny (deny.toml). Notable crates: snow (Noise
+  protocol), spake2 (SPAKE2), reed-solomon-simd (Reed-Solomon coding), curve25519-dalek
+  (BSD-3-Clause).

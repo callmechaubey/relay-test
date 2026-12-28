@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 The Teleset authors
+SPDX-License-Identifier: Apache-2.0
+-->
+
+<!-- A telegraph key inside a rubber-stamp ring. 108dp canvas; art stays inside the
+     central 66dp safe zone (21..87). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stamp ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#7A1E1E"
+        android:strokeWidth="3"
+        android:pathData="M54,24 a30,30 0 1,1 -0.01,0 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#7A1E1E"
+        android:strokeWidth="1.2"
+        android:pathData="M54,29 a25,25 0 1,1 -0.01,0 Z" />
+
+    <!-- Base plate -->
+    <path
+        android:fillColor="#1E1A16"
+        android:pathData="M34,66 h40 a2,2 0 0 1 2,2 v3 a2,2 0 0 1 -2,2 h-40 a2,2 0 0 1 -2,-2 v-3 a2,2 0 0 1 2,-2 Z" />
+
+    <!-- Pivot post -->
+    <path
+        android:fillColor="#B08D57"
+        android:pathData="M60,55 h6 v11 h-6 Z" />
+
+    <!-- Brass lever, tilted down toward the knob -->
+    <path
+        android:fillColor="#B08D57"
+        android:pathData="M38,54.5 L72,50.5 L72.6,54.4 L38.6,58.4 Z" />
+
+    <!-- Knob -->
+    <path
+        android:fillColor="#1E1A16"
+        android:pathData="M31,52 h12 a2,2 0 0 1 2,2 v3 a2,2 0 0 1 -2,2 h-12 a2,2 0 0 1 -2,-2 v-3 a2,2 0 0 1 2,-2 Z" />
+
+    <!-- Contact spark -->
+    <path
+        android:fillColor="#7A1E1E"
+        android:pathData="M37,62 l3,-3 l1.5,1.5 l-3,3 Z" />
+</vector>

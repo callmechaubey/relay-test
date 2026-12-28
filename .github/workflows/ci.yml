@@ -1,0 +1,71 @@
+# SPDX-FileCopyrightText: 2026 The Teleset authors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Continuous integration: licence headers, the Rust core, and the Android unit tests and
+# debug build. Hardware tests on real phones are run by hand (see docs/testing.md).
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  licences:
+    name: Licence headers
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check SPDX headers
+        run: python3 tools/license_headers.py --check
+
+  rust:
+    name: Rust core
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the toolchain from rust-toolchain.toml
+        run: rustup show
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: core
+      - name: Format
+        run: cargo fmt --manifest-path core/Cargo.toml --all -- --check
+      - name: Lint (warnings are errors)
+        run: cargo clippy --manifest-path core/Cargo.toml --all-targets -- -D warnings
+      - name: Test
+        run: cargo test --manifest-path core/Cargo.toml
+      - name: Licence and supply-chain policy
+        run: |
+          cargo install cargo-deny --locked
+          cargo deny --manifest-path core/Cargo.toml check
+
+  android:
+    name: Android unit tests and debug build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+      - uses: android-actions/setup-android@v3
+      - name: Install SDK and NDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null
+          sdkmanager "platforms;android-37.2" "build-tools;36.0.0" "ndk;30.0.16248370"
+      - name: Install the Rust toolchain and cargo-ndk
+        run: |
+          rustup show
+          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+          cargo install cargo-ndk --locked
+      - name: Unit tests and debug build
+        run: ./gradlew --no-daemon :protocol:test :app:assembleDebug

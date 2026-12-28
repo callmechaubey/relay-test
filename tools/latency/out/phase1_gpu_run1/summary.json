@@ -1,0 +1,55 @@
+{
+  "line_readout_ms": {
+    "n": 9,
+    "mean": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "app_line_ms": {
+    "n": 33,
+    "mean": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "rtt_ms": {
+    "n": 33,
+    "mean": 6.6,
+    "p50": 6.0,
+    "p95": 10.0,
+    "max": 11.0
+  },
+  "queue_ms": {
+    "n": 33,
+    "mean": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "loss_percent": {
+    "n": 33,
+    "mean": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "frames_delivered": 0,
+  "frames_recovered": 0,
+  "frames_lost": 0,
+  "encoder_fps": {
+    "n": 0
+  },
+  "encoder_kb_per_frame": {
+    "n": 0
+  },
+  "keyframe_kb": {
+    "n": 0
+  },
+  "capture_to_output_ms_avg": {
+    "n": 0
+  },
+  "capture_to_output_ms_max": {
+    "n": 0
+  }
+}

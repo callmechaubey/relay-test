@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 The Teleset authors
+SPDX-License-Identifier: Apache-2.0
+-->
+
+<resources>
+    <color name="paper">#EFE6D2</color>
+    <color name="ink">#1E1A16</color>
+    <color name="oxblood">#7A1E1E</color>
+    <color name="brass">#B08D57</color>
+
+    <!-- Paper-coloured window so there is no white flash before Compose draws. -->
+    <style name="Theme.Teleset" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+    </style>
+</resources>

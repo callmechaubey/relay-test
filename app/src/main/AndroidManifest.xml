@@ -1,35 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 The Teleset authors
+SPDX-License-Identifier: Apache-2.0
+-->
+
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Phone-to-phone link and local-network discovery. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- Wi-Fi low-latency lock during a session. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
     <application
+        android:name=".TelesetApp"
         android:allowBackup="false"
-        android:icon="@android:drawable/ic_menu_view"
-        android:label="Relay Help"
-        android:supportsRtl="true"
-        android:fullBackupContent="@xml/backup_rules"
         android:dataExtractionRules="@xml/data_extraction_rules"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Teleset">
+
+        <!-- configChanges: rotating or folding the controller must not tear down a live session. -->
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|density"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".ShareActivity" android:exported="false" />
-        <activity android:name=".ControlActivity" android:exported="false" />
-        <service android:name=".capture.LanScreenShareService" android:exported="false"
-            android:foregroundServiceType="mediaProjection" />
-        <service android:name=".capture.RemoteInputAccessibilityService" android:exported="true"
+
+        <service
+            android:name=".controlled.ListenerService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse|mediaProjection">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Lets a paired phone that you approved remotely control this device over your own network." />
+        </service>
+
+        <!-- Shows Android's "Start now" screen-recording prompt when a paired phone connects. -->
+        <activity
+            android:name=".controlled.ProjectionActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Touch control for assisted mode: taps, swipes and system keys only. -->
+        <service
+            android:name=".controlled.TouchService"
+            android:exported="true"
+            android:label="@string/touch_service_label"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
-            <intent-filter><action android:name="android.accessibilityservice.AccessibilityService" /></intent-filter>
-            <meta-data android:name="android.accessibilityservice" android:resource="@xml/remote_control_accessibility_service" />
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/touch_service" />
         </service>
     </application>
+
 </manifest>

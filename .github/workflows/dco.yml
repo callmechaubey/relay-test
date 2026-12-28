@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: 2026 The Teleset authors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Developer Certificate of Origin: every commit in a pull request must carry a
+# "Signed-off-by:" line (see CONTRIBUTING.md).
+
+name: DCO
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  signoff:
+    name: Signed-off-by on every commit
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check each commit
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          status=0
+          for commit in $(git rev-list "$BASE_SHA".."$HEAD_SHA"); do
+            if ! git log -1 --format=%B "$commit" | grep -qE '^Signed-off-by: .+ <.+>$'; then
+              echo "::error::commit $commit has no Signed-off-by line (use git commit -s)"
+              status=1
+            fi
+          done
+          exit "$status"

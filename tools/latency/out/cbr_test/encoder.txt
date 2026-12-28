@@ -1,0 +1,6 @@
+--------- beginning of main
+10-10 23:26:59.847 I/teleset-screen-encoder(27140): encoder 34.5 fps, 5.3 KB/frame, 2 keyframes (41 KB each), capture-to-output 51.3 ms avg 100.0 ms max
+10-10 23:27:01.850 I/teleset-screen-encoder(27140): encoder 39.4 fps, 7.5 KB/frame, 6 keyframes (36 KB each), capture-to-output 39.6 ms avg 55.9 ms max
+10-10 23:27:03.852 I/teleset-screen-encoder(27140): encoder 38.4 fps, 6.1 KB/frame, 7 keyframes (31 KB each), capture-to-output 43.2 ms avg 97.1 ms max
+10-10 23:27:05.864 I/teleset-screen-encoder(27140): encoder 39.3 fps, 7.8 KB/frame, 6 keyframes (42 KB each), capture-to-output 42.8 ms avg 60.1 ms max
+10-10 23:27:07.863 I/teleset-screen-encoder(27140): encoder 37.5 fps, 5.8 KB/frame, 4 keyframes (40 KB each), capture-to-output 40.9 ms avg 57.4 ms max

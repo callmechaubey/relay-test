@@ -1,0 +1,54 @@
+# SPDX-FileCopyrightText: 2026 The Teleset authors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Headscale configuration for testing the embedded tailnet on the local Wi-Fi.
+# tools/tailnet/headscale.sh fills in @SERVER_URL@ and @DATA@ and writes the result to
+# tools/tailnet/data/headscale.yaml. Not for production: plain HTTP, laptop only.
+
+server_url: @SERVER_URL@
+listen_addr: 0.0.0.0:8080
+metrics_listen_addr: 127.0.0.1:9090
+grpc_listen_addr: 127.0.0.1:50443
+grpc_allow_insecure: false
+disable_check_updates: true
+
+noise:
+  private_key_path: @DATA@/noise_private.key
+
+prefixes:
+  v4: 100.64.0.0/10
+  v6: fd7a:115c:a1e0::/48
+  allocation: sequential
+
+# Relays: Tailscale's public ones (your choice for the test). Their terms for use with
+# Headscale are unclear; check before any release, or run our own relay.
+derp:
+  server:
+    enabled: false
+  urls:
+    - https://controlplane.tailscale.com/derpmap/default
+  paths: []
+  auto_update_enabled: true
+  update_frequency: 24h
+
+ephemeral_node_inactivity_timeout: 30m
+
+database:
+  type: sqlite
+  sqlite:
+    path: @DATA@/db.sqlite
+    write_ahead_log: true
+
+dns:
+  magic_dns: false
+  override_local_dns: false
+  base_domain: teleset.internal
+  nameservers:
+    global: []
+
+unix_socket: @DATA@/headscale.sock
+unix_socket_permission: "0770"
+
+log:
+  level: info
+  format: text

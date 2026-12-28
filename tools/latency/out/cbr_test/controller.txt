@@ -1,0 +1,48 @@
+--------- beginning of main
+10-10 23:26:38.718 I/teleset-controller(27749): stats line=293ms rtt=10ms queue=29ms loss=0.0% bitrate=12.0Mbps delivered=4 recovered=1 lost=0 late=0 nacks=0 retransmits=0
+10-10 23:26:39.073 I/teleset-controller(27749): stages frames=2 encode=42.6ms/50.4ms transit=39.4ms/76.3ms display=3123.6ms/6010.9ms total=3207.4ms/6138.4ms (avg/max)
+10-10 23:26:39.725 I/teleset-controller(27749): stats line=197ms rtt=21ms queue=23ms loss=0.0% bitrate=12.0Mbps delivered=16 recovered=3 lost=1 late=1 nacks=3 retransmits=0
+10-10 23:26:40.732 I/teleset-controller(27749): stats line=107ms rtt=21ms queue=12ms loss=0.0% bitrate=12.0Mbps delivered=36 recovered=3 lost=2 late=1 nacks=3 retransmits=0
+10-10 23:26:41.259 I/teleset-controller(27749): stages frames=38 encode=42.3ms/65.3ms transit=24.5ms/261.8ms display=73.0ms/413.9ms total=141.7ms/451.5ms (avg/max)
+10-10 23:26:41.740 I/teleset-controller(27749): stats line=101ms rtt=13ms queue=9ms loss=0.0% bitrate=12.0Mbps delivered=57 recovered=3 lost=3 late=1 nacks=3 retransmits=0
+10-10 23:26:42.748 I/teleset-controller(27749): stats line=90ms rtt=17ms queue=14ms loss=0.0% bitrate=12.0Mbps delivered=92 recovered=4 lost=3 late=1 nacks=3 retransmits=0
+10-10 23:26:43.268 I/teleset-controller(27749): stages frames=79 encode=42.8ms/84.7ms transit=11.7ms/42.3ms display=39.4ms/318.9ms total=95.1ms/356.2ms (avg/max)
+10-10 23:26:43.758 I/teleset-controller(27749): stats line=111ms rtt=13ms queue=16ms loss=0.0% bitrate=12.0Mbps delivered=132 recovered=4 lost=3 late=1 nacks=3 retransmits=0
+10-10 23:26:44.765 I/teleset-controller(27749): stats line=127ms rtt=17ms queue=54ms loss=0.0% bitrate=12.0Mbps delivered=169 recovered=9 lost=3 late=1 nacks=3 retransmits=0
+10-10 23:26:45.388 I/teleset-controller(27749): stages frames=56 encode=37.4ms/50.5ms transit=33.5ms/155.5ms display=53.7ms/391.6ms total=125.8ms/586.0ms (avg/max)
+10-10 23:26:45.773 I/teleset-controller(27749): stats line=214ms rtt=23ms queue=123ms loss=0.0% bitrate=12.0Mbps delivered=180 recovered=15 lost=4 late=4 nacks=10 retransmits=0
+10-10 23:26:46.780 I/teleset-controller(27749): stats line=109ms rtt=19ms queue=21ms loss=0.0% bitrate=12.0Mbps delivered=207 recovered=18 lost=5 late=4 nacks=10 retransmits=0
+10-10 23:26:47.455 I/teleset-controller(27749): stages frames=46 encode=37.6ms/52.5ms transit=38.4ms/162.0ms display=58.5ms/310.3ms total=135.7ms/522.4ms (avg/max)
+10-10 23:26:47.787 I/teleset-controller(27749): stats line=112ms rtt=21ms queue=38ms loss=0.0% bitrate=12.0Mbps delivered=245 recovered=21 lost=5 late=5 nacks=11 retransmits=0
+10-10 23:26:48.794 I/teleset-controller(27749): stats line=106ms rtt=20ms queue=34ms loss=0.0% bitrate=12.0Mbps delivered=286 recovered=28 lost=5 late=5 nacks=11 retransmits=0
+10-10 23:26:49.801 I/teleset-controller(27749): stats line=162ms rtt=23ms queue=102ms loss=0.0% bitrate=12.0Mbps delivered=295 recovered=33 lost=6 late=6 nacks=14 retransmits=0
+10-10 23:26:49.994 I/teleset-controller(27749): stages frames=72 encode=41.4ms/56.8ms transit=40.1ms/133.4ms display=51.7ms/594.3ms total=134.6ms/782.2ms (avg/max)
+10-10 23:26:50.834 I/teleset-controller(27749): stats line=276ms rtt=21ms queue=139ms loss=0.0% bitrate=12.0Mbps delivered=304 recovered=36 lost=8 late=7 nacks=18 retransmits=0
+10-10 23:26:51.839 I/teleset-controller(27749): stats line=300ms rtt=12ms queue=190ms loss=0.0% bitrate=12.0Mbps delivered=316 recovered=39 lost=10 late=10 nacks=25 retransmits=0
+10-10 23:26:52.051 I/teleset-controller(27749): stages frames=21 encode=37.3ms/52.7ms transit=161.3ms/285.2ms display=117.8ms/332.0ms total=318.2ms/504.6ms (avg/max)
+10-10 23:26:52.845 I/teleset-controller(27749): stats line=109ms rtt=16ms queue=41ms loss=0.0% bitrate=12.0Mbps delivered=351 recovered=41 lost=10 late=10 nacks=25 retransmits=0
+10-10 23:26:53.851 I/teleset-controller(27749): stats line=93ms rtt=12ms queue=35ms loss=0.0% bitrate=12.0Mbps delivered=386 recovered=43 lost=10 late=10 nacks=25 retransmits=0
+10-10 23:26:54.087 I/teleset-controller(27749): stages frames=80 encode=40.2ms/65.8ms transit=21.3ms/111.9ms display=35.4ms/253.7ms total=98.4ms/391.4ms (avg/max)
+10-10 23:26:54.857 I/teleset-controller(27749): stats line=141ms rtt=14ms queue=55ms loss=0.0% bitrate=12.0Mbps delivered=425 recovered=46 lost=10 late=10 nacks=25 retransmits=0
+10-10 23:26:55.866 I/teleset-controller(27749): stats line=158ms rtt=26ms queue=94ms loss=0.0% bitrate=12.0Mbps delivered=463 recovered=48 lost=10 late=10 nacks=25 retransmits=0
+10-10 23:26:56.116 I/teleset-controller(27749): stages frames=80 encode=45.0ms/98.0ms transit=46.7ms/115.1ms display=37.8ms/300.0ms total=131.2ms/414.3ms (avg/max)
+10-10 23:26:56.874 I/teleset-controller(27749): stats line=188ms rtt=19ms queue=135ms loss=0.0% bitrate=12.0Mbps delivered=485 recovered=52 lost=12 late=11 nacks=29 retransmits=0
+10-10 23:26:57.880 I/teleset-controller(27749): stats line=113ms rtt=16ms queue=17ms loss=0.0% bitrate=12.0Mbps delivered=508 recovered=58 lost=12 late=11 nacks=29 retransmits=0
+10-10 23:26:58.271 I/teleset-controller(27749): stages frames=44 encode=37.9ms/53.8ms transit=38.4ms/204.7ms display=61.9ms/842.5ms total=139.3ms/1072.9ms (avg/max)
+10-10 23:26:58.890 I/teleset-controller(27749): stats line=128ms rtt=18ms queue=61ms loss=0.0% bitrate=12.0Mbps delivered=547 recovered=62 lost=12 late=11 nacks=29 retransmits=0
+10-10 23:26:59.895 I/teleset-controller(27749): stats line=97ms rtt=17ms queue=21ms loss=0.0% bitrate=12.0Mbps delivered=588 recovered=66 lost=12 late=11 nacks=29 retransmits=0
+10-10 23:27:00.344 I/teleset-controller(27749): stages frames=71 encode=49.5ms/99.2ms transit=31.5ms/126.0ms display=42.5ms/286.8ms total=124.9ms/375.7ms (avg/max)
+10-10 23:27:00.903 I/teleset-controller(27749): stats line=155ms rtt=21ms queue=103ms loss=0.0% bitrate=12.0Mbps delivered=605 recovered=69 lost=13 late=12 nacks=31 retransmits=0
+10-10 23:27:01.907 I/teleset-controller(27749): stats line=249ms rtt=14ms queue=79ms loss=0.0% bitrate=12.0Mbps delivered=610 recovered=70 lost=15 late=14 nacks=37 retransmits=0
+10-10 23:27:02.364 I/teleset-controller(27749): stages frames=31 encode=39.1ms/54.9ms transit=65.9ms/125.8ms display=78.4ms/440.4ms total=184.3ms/601.1ms (avg/max)
+10-10 23:27:02.914 I/teleset-controller(27749): stats line=96ms rtt=24ms queue=54ms loss=0.0% bitrate=12.0Mbps delivered=645 recovered=73 lost=15 late=14 nacks=37 retransmits=0
+10-10 23:27:03.918 I/teleset-controller(27749): stats line=140ms rtt=17ms queue=70ms loss=0.0% bitrate=12.0Mbps delivered=678 recovered=79 lost=15 late=14 nacks=37 retransmits=0
+10-10 23:27:04.443 I/teleset-controller(27749): stages frames=80 encode=44.4ms/96.6ms transit=37.5ms/134.0ms display=37.8ms/230.7ms total=121.1ms/375.5ms (avg/max)
+10-10 23:27:04.941 I/teleset-controller(27749): stats line=129ms rtt=17ms queue=68ms loss=0.0% bitrate=12.0Mbps delivered=713 recovered=85 lost=15 late=15 nacks=40 retransmits=0
+10-10 23:27:05.953 I/teleset-controller(27749): stats line=172ms rtt=19ms queue=31ms loss=0.0% bitrate=12.0Mbps delivered=724 recovered=89 lost=16 late=16 nacks=41 retransmits=0
+10-10 23:27:06.506 I/teleset-controller(27749): stages frames=47 encode=37.8ms/55.2ms transit=26.7ms/142.6ms display=59.3ms/694.4ms total=125.0ms/800.6ms (avg/max)
+10-10 23:27:06.960 I/teleset-controller(27749): stats line=106ms rtt=13ms queue=25ms loss=0.0% bitrate=12.0Mbps delivered=764 recovered=90 lost=16 late=16 nacks=41 retransmits=0
+10-10 23:27:07.965 I/teleset-controller(27749): stats line=120ms rtt=16ms queue=42ms loss=0.0% bitrate=12.0Mbps delivered=801 recovered=92 lost=16 late=16 nacks=41 retransmits=0
+10-10 23:27:08.765 I/teleset-controller(27749): stages frames=70 encode=42.2ms/59.1ms transit=27.6ms/116.6ms display=45.4ms/385.1ms total=116.5ms/494.7ms (avg/max)
+10-10 23:27:08.972 I/teleset-controller(27749): stats line=131ms rtt=21ms queue=43ms loss=0.0% bitrate=12.0Mbps delivered=835 recovered=94 lost=16 late=16 nacks=41 retransmits=0
+10-10 23:27:09.980 I/teleset-controller(27749): stats line=132ms rtt=11ms queue=56ms loss=0.0% bitrate=12.0Mbps delivered=853 recovered=97 lost=16 late=16 nacks=41 retransmits=0
